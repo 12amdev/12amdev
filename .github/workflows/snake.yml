@@ -24,7 +24,7 @@ jobs:
       - name: Ciudad de noche
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: mkdir -p dist && node scripts/ciudad.mjs "$GITHUB_REPOSITORY_OWNER" dist/ciudad.svg
+        run: mkdir -p dist && node scripts/ciudad.mjs "$GITHUB_REPOSITORY_OWNER" dist
 
       - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
         with:

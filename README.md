@@ -1,4 +1,4 @@
-<img src="assets/portada.svg" width="100%" alt="Santiago Márquez, desarrollador full-stack en Cuenca, Ecuador. Foto del puente de Brooklyn de noche.">
+<img src="assets/portada.webp" width="100%" alt="Azotea de noche después de la lluvia, con un sofá, una casetera y un gato. Enfrente, un letrero de neón dice Santiago Márquez.">
 
 <p align="right"><b>Español</b> · <a href="README.en.md">English</a></p>
 
@@ -6,43 +6,89 @@ Soy Santiago, estudiante de la **Universidad Católica de Cuenca** y desarrollad
 
 ## Proyectos
 
-<a href="https://github.com/SantiagoMarquez06/neuroacceso"><img src="assets/letrero-neuroacceso-es.svg" width="100%" alt="NeuroAcceso"></a>
+<a href="https://github.com/SantiagoMarquez06/neuroacceso"><img src="assets/local-neuroacceso.webp" align="left" width="400" alt="Laboratorio con monitores de ondas cerebrales y un maniquí con casco EEG"></a>
 
-Controla el PC sin manos con un casco EEG: mueves la cabeza, haces gestos y el teclado habla por ti. Prototipo académico en equipo de dos; yo hice el motor.<br><sub>Python, FastAPI, React, TypeScript</sub>
+### NeuroAcceso
 
-<a href="https://github.com/SantiagoMarquez06/Tests-meshcompute"><img src="assets/letrero-meshcompute-es.svg" width="100%" alt="MeshCompute"></a>
+Controla el PC sin manos con un casco EEG: mueves la cabeza, haces gestos y el teclado habla por ti.
 
-Marketplace P2P de inferencia de IA, diseñado para que el servidor central nunca vea tu prompt. Prototipo en equipo de tres, con pagos simulados o en testnet.<br><sub>TypeScript, Node.js, Fastify</sub>
+Prototipo académico en equipo de dos; yo hice el motor.
 
-<img src="assets/letrero-facturacion-es.svg" width="100%" alt="Facturación SRI (código privado)">
+<sub>Python, FastAPI, React, TypeScript</sub>
 
-Facturación electrónica para Ecuador: genera el XML, lo firma con XAdES-BES y lo envía al SRI. Hecho en equipo.<br><sub>Java 25, Spring Boot, PostgreSQL, React</sub>
+[Ver el código](https://github.com/SantiagoMarquez06/neuroacceso)
 
-<img src="assets/letrero-ntag213-es.svg" width="100%" alt="NTAG213 Studio (código privado)">
+<br clear="all">
 
-App móvil para leer, escribir y configurar etiquetas NFC, con 22 tipos de registro. En desarrollo, en equipo de dos.<br><sub>Flutter, Dart, Kotlin, Swift</sub>
+<a href="https://github.com/SantiagoMarquez06/Tests-meshcompute"><img src="assets/local-meshcompute.webp" align="right" width="400" alt="Garaje con servidores conectados entre sí por cables de colores"></a>
 
-<img src="assets/letrero-murdered-souls-es.svg" width="100%" alt="Murdered Souls (código privado)">
+### MeshCompute
 
-Juego de detectives para dos: las pistas se reparten, el tablero se comparte y hay tres casos originales. Hecho por mi cuenta.<br><sub>React, TypeScript, Supabase</sub>
+Marketplace P2P de inferencia de IA, diseñado para que el servidor central nunca vea tu prompt.
+
+Prototipo en equipo de tres, con pagos simulados o en testnet.
+
+<sub>TypeScript, Node.js, Fastify</sub>
+
+[Ver el código](https://github.com/SantiagoMarquez06/Tests-meshcompute)
+
+<br clear="all">
+
+<img src="assets/local-facturacion-es.webp" align="left" width="400" alt="Papelería abierta 24 horas con una impresora que no deja de sacar facturas">
+
+### Facturación SRI
+
+Facturación electrónica para Ecuador: genera el XML, lo firma con XAdES-BES y lo envía al SRI.
+
+Hecho en equipo.
+
+<sub>Java 25, Spring Boot, PostgreSQL, React</sub>
+
+<sub>Código privado</sub>
+
+<br clear="all">
+
+<img src="assets/local-ntag213.webp" align="right" width="400" alt="Tienda de teléfonos con un letrero de un móvil que lee una etiqueta NFC">
+
+### NTAG213 Studio
+
+App móvil para leer, escribir y configurar etiquetas NFC, con 22 tipos de registro.
+
+En desarrollo, en equipo de dos.
+
+<sub>Flutter, Dart, Kotlin, Swift</sub>
+
+<sub>Código privado</sub>
+
+<br clear="all">
+
+<img src="assets/local-murdered-souls.webp" align="left" width="400" alt="Oficina de detective con la silueta de un hombre con sombrero y un tablero de pistas">
+
+### Murdered Souls
+
+Juego de detectives para dos: las pistas se reparten, el tablero se comparte y hay tres casos originales.
+
+Hecho por mi cuenta.
+
+<sub>React, TypeScript, Supabase</sub>
+
+<sub>Código privado</sub>
+
+<br clear="all">
 
 ## Con qué trabajo
 
-<img src="assets/logos.svg" width="100%" alt="Java, TypeScript, Python, Dart, Spring Boot, React, Next.js, Angular, FastAPI, Flutter, PostgreSQL, Supabase, Docker">
-
-Cada línea es un proyecto y cada estación, una tecnología que usa.
-
-<img src="assets/plano.svg" width="100%" alt="Plano de metro. NeuroAcceso: Python, FastAPI, TypeScript, React. MeshCompute: TypeScript, Node.js. Murdered Souls: TypeScript, React, Supabase, PostgreSQL. Facturación SRI: TypeScript, React, PostgreSQL, Java, Spring Boot, Docker. NTAG213 Studio: Flutter, Dart, Kotlin, Swift.">
+<img src="assets/cintas.webp" width="100%" alt="Repisa con cintas de casete: Java, TypeScript, Python, Dart, Spring Boot, React, Next.js, Angular, FastAPI, Flutter, PostgreSQL, Supabase, Docker">
 
 ## Mi año en GitHub
 
-Cada edificio es una semana. Las ventanas encendidas son los días en que subí algo.
+Cada edificio es un mes. Las ventanas encendidas son los días en que subí algo.
 
-<img src="https://raw.githubusercontent.com/SantiagoMarquez06/SantiagoMarquez06/output/ciudad.svg" width="100%" alt="Mis contribuciones del último año dibujadas como una ciudad de noche">
+<img src="https://raw.githubusercontent.com/SantiagoMarquez06/SantiagoMarquez06/output/ciudad-es.svg" width="100%" alt="Mis contribuciones del último año dibujadas como una cuadra de noche">
+
+[Ver mis contribuciones en otros juegos](animaciones.md)
 
 ## Contacto
 
 [santiago.marquez.06@est.ucacue.edu.ec](mailto:santiago.marquez.06@est.ucacue.edu.ec)<br>
 Universidad Católica de Cuenca, Ecuador
-
-<img src="assets/cierre.svg" width="100%" alt="Taxi de Nueva York bajo la lluvia, de noche">

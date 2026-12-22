@@ -1,9 +1,7 @@
 # Créditos
 
-Fotos CC0 (dominio público), con color y grano añadidos:
+Las escenas son originales, pintadas por código con la librería [pixelcore](https://github.com/xikhar/pixelcore) (MIT).
 
-- `portada.svg`: puente de Brooklyn, https://www.rawpixel.com/image/5963204/free-public-domain-cc0-photo
-- `cierre.svg`: taxi en Nueva York, https://www.rawpixel.com/image/3305051/free-photo-image-new-york-taxi-sign
-- `fondo-ciudad.jpg`: Nueva York de noche, https://www.rawpixel.com/image/6040219/photo-image-light-public-domain-nature
+Letra de los rótulos: Jersey 10, 15 y 25, de Sarah Cadigan-Fried (SIL Open Font License).
 
-Logos de `logos.svg`: Skill Icons, https://skillicons.dev. Letra de los rótulos: TeX Gyre Heros.
+Juegos de `animaciones.md`: [Platane/snk](https://github.com/Platane/snk) y [pacman-contribution-graph](https://github.com/abozanona/pacman-contribution-graph).

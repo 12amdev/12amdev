@@ -2,7 +2,7 @@
 
 ## Ciudad
 
-<img src="https://raw.githubusercontent.com/SantiagoMarquez06/SantiagoMarquez06/output/ciudad.svg" width="100%" alt="Ciudad">
+<img src="https://raw.githubusercontent.com/SantiagoMarquez06/SantiagoMarquez06/output/ciudad-es.svg" width="100%" alt="Ciudad">
 
 ## Serpiente
 
