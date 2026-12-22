@@ -15,12 +15,13 @@ if (!res.ok || json.errors) throw new Error(`GitHub respondió ${res.status}: ${
 const weeks = json.data.user.contributionsCollection.contributionCalendar.weeks;
 
 const file = (name) => readFileSync(new URL(name, import.meta.url));
+const walkers = JSON.parse(file("./paseo.json"));
 const background = file("./barrio.png").toString("base64"), letters = JSON.parse(file("./letras.json"));
-const W = 423, H = 150, GROUND = 122, TOP = 41; // TOP = fila de ventanas del domingo
+const W = 423, H = 158, GROUND = 126, TOP = 44; // TOP = fila de ventanas del domingo
 const NAMES = { es: ["ENE", "FEB", "MAR", "ABR", "MAY", "JUN", "JUL", "AGO", "SEP", "OCT", "NOV", "DIC"], en: ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"] };
 // pared, borde claro, lado en sombra, ventana apagada, rótulo
-const WALLS = [["#4a2629", "#7a4236", "#351b20", "#24131a", "#ff8a72"], ["#22403d", "#437066", "#18302f", "#10211f", "#9ff0d6"], ["#29384a", "#465a6c", "#1b2636", "#111a27", "#a9d2ff"], ["#513d20", "#8a6a33", "#3a2b17", "#241a10", "#ffd38a"], ["#3b2a45", "#614a66", "#281d32", "#1a1323", "#ffb0a0"]];
-const LIT = { FIRST_QUARTILE: ["#c97f2e", "#a9621f"], SECOND_QUARTILE: ["#ffb24a", "#d58a35"], THIRD_QUARTILE: ["#ffcf7d", "#ffb24a"], FOURTH_QUARTILE: ["#fff3d3", "#ffd98c"] };
+const WALLS = [["#5a3a56", "#b0707c", "#3d2a4a", "#2a1d3c", "#ff9a84"], ["#2f5264", "#8fc0b8", "#233e54", "#182a42", "#9ff0d6"], ["#3a3a6a", "#8f88b8", "#2a2a54", "#1d1d40", "#b4c8ff"], ["#7a4a48", "#f0b07e", "#53334a", "#38223a", "#ffd38a"], ["#5a2e44", "#d07868", "#3a2038", "#281630", "#ffb0a0"]];
+const LIT = { FIRST_QUARTILE: ["#d98a45", "#b8643a"], SECOND_QUARTILE: ["#f5b862", "#d98a45"], THIRD_QUARTILE: ["#ffcf7d", "#ffb24a"], FOURTH_QUARTILE: ["#fff3d3", "#ffd98c"] };
 
 // un mes por edificio
 const months = [];
@@ -59,7 +60,7 @@ function draw(lang) {
       lights += `<g class="w" style="animation-delay:-${(k++ * 3.7 % 30).toFixed(1)}s"><path fill="${lit[0]}" d="M${wx} ${wy}h4v6h-4z"/><path fill="${lit[1]}" d="M${wx} ${wy}h4v1h-4zM${wx} ${wy + 5}h4v1h-4z"/></g>`;
     } });
     const name = NAMES[lang][month], nw = wordWidth(name);
-    rect("#0e1420", x, GROUND - 17, w, 17); rect(edge, x, GROUND - 17, w, 1);
+    rect("#17152f", x, GROUND - 17, w, 17); rect(edge, x, GROUND - 17, w, 1);
     if (nw <= w) signs.push([name, x + ((w - nw + 1) >> 1), GROUND - 14, neon]);
     x += w + 2;
   });
@@ -69,17 +70,19 @@ function draw(lang) {
   let rain = "";
   for (let i = 0; i < 46; i++) { const a = (i * 97) % W, b = (i * 61) % H; rain += `M${a} ${b}h1v${3 + (i % 3)}h-1z`; }
   // autobús nocturno
-  const bus = `<g class="bus"><path fill="#a53b38" d="M0 0h44v13h-44z"/><path fill="#ff6b57" d="M0 0h44v1h-44z"/><path fill="#eed9ab" d="M0 8h44v1h-44z"/><path fill="#ffd98c" d="M3 3h6v4h-6zM11 3h6v4h-6zM19 3h6v4h-6zM27 3h6v4h-6zM36 3h7v5h-7z"/><path fill="#0a0d15" d="M6 11h7v4h-7zM31 11h7v4h-7z"/><path fill="#7b929c" d="M8 12h3v2h-3zM33 12h3v2h-3z"/><path fill="#fff3d3" d="M43 10h2v2h-2z"/><path fill="#ffe6ae" opacity=".22" d="M45 9h8v5h-8zM53 10h8v5h-8zM61 11h8v4h-8z"/></g>`;
+  const bus = `<g class="bus"><path fill="#c9574a" d="M0 0h44v12h-44z"/><path fill="#ff6b57" d="M0 0h44v1h-44z"/><path fill="#eed9ab" d="M0 8h44v1h-44z"/><path fill="#ffd98c" d="M3 3h6v4h-6zM11 3h6v4h-6zM19 3h6v4h-6zM27 3h6v4h-6zM36 3h7v5h-7z"/><path fill="#0a0d15" d="M6 11h7v4h-7zM31 11h7v4h-7z"/><path fill="#7b929c" d="M8 12h3v2h-3zM33 12h3v2h-3z"/><path fill="#fff3d3" d="M43 10h2v2h-2z"/><path fill="#ffe6ae" opacity=".22" d="M45 9h8v5h-8zM53 10h8v5h-8zM61 11h8v4h-8z"/></g>`;
   const label = lang === "es" ? `Contribuciones de ${user} en el último año: cada edificio es un mes y cada ventana encendida, un día con actividad` : `${user}'s contributions over the last year: each building is a month and each lit window is an active day`;
-  return `<svg xmlns="http://www.w3.org/2000/svg" width="846" height="300" viewBox="0 0 ${W} ${H}" shape-rendering="crispEdges" role="img" aria-label="${label}"><style>
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="846" height="316" viewBox="0 0 ${W} ${H}" shape-rendering="crispEdges" role="img" aria-label="${label}"><style>
 @keyframes w{0%,3%{opacity:.25}4%,100%{opacity:1}}.w{animation:w 30s step-end infinite}@keyframes b{50%{opacity:.15}}.b{animation:b 2s step-end infinite}
 @keyframes s{from{transform:translateY(0);opacity:.6}to{transform:translateY(-14px);opacity:0}}.s{animation:s 6s steps(12) infinite}
-@keyframes r{to{transform:translate(-20px,${H}px)}}.r{animation:r 1.1s steps(22) infinite}@keyframes bus{0%{transform:translate(-80px,${GROUND + 6}px)}55%,100%{transform:translate(${W + 20}px,${GROUND + 6}px)}}.bus{animation:bus 22s steps(500) infinite}
-@media (prefers-reduced-motion:reduce){.r,.s,.bus{animation:none}.bus{transform:translate(300px,${GROUND + 6}px)}}</style>
+@keyframes r{to{transform:translate(-20px,${H}px)}}.r{animation:r 1.1s steps(22) infinite}@keyframes bus{0%{transform:translate(-80px,${GROUND + 14}px)}55%,100%{transform:translate(${W + 20}px,${GROUND + 14}px)}}.bus{animation:bus 22s steps(500) infinite}@keyframes walk{from{transform:translate(-40px,${GROUND - 14}px)}to{transform:translate(${W + 10}px,${GROUND - 14}px)}}.walk{animation:walk 44s steps(460) infinite}@keyframes f{50%{opacity:0}}.f1{animation:f .6s step-end infinite}.f2{animation:f .6s step-end -.3s infinite}
+@media (prefers-reduced-motion:reduce){.r,.s,.bus,.walk,.f1,.f2{animation:none}.f2{display:none}.walk{transform:translate(60px,${GROUND - 14}px)}.bus{transform:translate(300px,${GROUND + 14}px)}}</style>
 <image href="data:image/png;base64,${background}" width="${W}" height="${H}" style="image-rendering:pixelated"/>
-<defs><g id="c">${city}${neon}<path fill="#ffb24a" opacity=".2" d="${halo}"/>${lights}</g><clipPath id="f"><path d="M0 ${GROUND + 2}h${W}v${H - GROUND - 2}h-${W}z"/></clipPath></defs>
-<g clip-path="url(#f)"><use href="#c" opacity=".34" transform="matrix(1 0 0 -.62 0 ${GROUND * 1.62 + 1})"/><path fill="#0e1420" opacity=".55" d="${Array.from({ length: 9 }, (_, i) => `M0 ${GROUND + 4 + i * 3}h${W}v1h-${W}z`).join("")}"/></g>
-<use href="#c"/><path fill="#465a6c" d="M0 ${GROUND}h${W}v1h-${W}z"/><path fill="#18202e" d="M0 ${GROUND + 1}h${W}v1h-${W}z"/>${bus}
+<defs><g id="l"><path fill="#ffb24a" opacity=".2" d="${halo}"/>${lights}</g><clipPath id="f"><path d="M0 ${GROUND + 17}h${W}v${H - GROUND - 17}h-${W}z"/></clipPath></defs>
+${city}${neon}<use href="#l"/>
+<path fill="#3a3560" d="M0 ${GROUND}h${W}v14h-${W}z"/><path fill="#77688e" d="M0 ${GROUND}h${W}v1h-${W}zM0 ${GROUND + 14}h${W}v1h-${W}z"/><path fill="#2f2b52" d="M0 ${GROUND + 7}h${W}v1h-${W}z${Array.from({ length: 20 }, (_, i) => `M${8 + i * 22} ${GROUND + 1}h1v6h-1zM${19 + i * 22} ${GROUND + 8}h1v6h-1z`).join("")}"/><path fill="#15183a" d="M0 ${GROUND + 15}h${W}v17h-${W}z"/><path fill="#0d0f28" d="M0 ${GROUND + 15}h${W}v2h-${W}z"/>
+<g clip-path="url(#f)"><use href="#l" opacity=".4" transform="matrix(1 0 0 -.2 0 ${GROUND + 15 + (GROUND - 17) * 0.2})"/><path fill="#6a6480" d="${Array.from({ length: 13 }, (_, i) => `M${6 + i * 34} ${GROUND + 24}h16v1h-16z`).join("")}"/></g>
+<g class="walk"><g class="f1">${walkers[0]}</g><g class="f2">${walkers[1]}</g></g>${bus}
 <g class="r" fill="#9fc4d8" opacity=".28"><path d="${rain}"/><path transform="translate(20 -${H})" d="${rain}"/></g></svg>\n`;
 }
 for (const lang of ["es", "en"]) writeFileSync(`${dir}/ciudad-${lang}.svg`, draw(lang));
