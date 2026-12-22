@@ -1,4 +1,4 @@
-<img src="assets/portada.webp" width="100%" alt="Dusk in the city: someone with headphones codes on a rooftop next to a black cat, with the moon behind them. A neon sign reads Santiago Márquez.">
+<img src="assets/azotea.webp" width="100%" alt="Dusk in the city: someone with headphones codes on a rooftop next to a black cat, with the moon behind them. A neon sign reads Santiago Márquez.">
 
 <p align="right"><a href="README.md">Español</a> · <b>English</b></p>
 
@@ -53,7 +53,7 @@ Private code
 
 ## What I work with
 
-<img src="assets/cintas.webp" width="100%" alt="Shelf with a tape player, a sleeping cat and cassette tapes: Java, TypeScript, Python, Dart, Spring Boot, React, Next.js, Angular, FastAPI, Flutter, PostgreSQL, Supabase, Docker">
+<img src="assets/repisa.webp" width="100%" alt="Shelf with a tape player, a sleeping cat and cassette tapes: Java, TypeScript, Python, Dart, Spring Boot, React, Next.js, Angular, FastAPI, Flutter, PostgreSQL, Supabase, Docker">
 
 ## My year on GitHub
 

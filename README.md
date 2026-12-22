@@ -1,4 +1,4 @@
-<img src="assets/portada.webp" width="100%" alt="Atardecer en la ciudad: alguien con audífonos programa en una azotea junto a su gato negro, con la luna detrás. Un letrero de neón dice Santiago Márquez.">
+<img src="assets/azotea.webp" width="100%" alt="Atardecer en la ciudad: alguien con audífonos programa en una azotea junto a su gato negro, con la luna detrás. Un letrero de neón dice Santiago Márquez.">
 
 <p align="right"><b>Español</b> · <a href="README.en.md">English</a></p>
 
@@ -53,7 +53,7 @@ Código privado
 
 ## Con qué trabajo
 
-<img src="assets/cintas.webp" width="100%" alt="Repisa con una casetera, un gato dormido y cintas de casete: Java, TypeScript, Python, Dart, Spring Boot, React, Next.js, Angular, FastAPI, Flutter, PostgreSQL, Supabase, Docker">
+<img src="assets/repisa.webp" width="100%" alt="Repisa con una casetera, un gato dormido y cintas de casete: Java, TypeScript, Python, Dart, Spring Boot, React, Next.js, Angular, FastAPI, Flutter, PostgreSQL, Supabase, Docker">
 
 ## Mi año en GitHub
 
