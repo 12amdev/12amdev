@@ -1,0 +1,49 @@
+name: Animaciones de contribuciones
+
+on:
+  schedule:
+    - cron: "17 5 * * *" # cada día, 00:17 en Ecuador
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contribuciones
+  cancel-in-progress: true
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Ciudad de noche
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: mkdir -p dist && node scripts/ciudad.mjs "$GITHUB_REPOSITORY_OWNER" dist/ciudad.svg
+
+      - uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3.5.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?color_snake=#ffcf7d&color_dots=#1b1e23,#5c4526,#a87436,#e8ae58,#ffe9b8
+            dist/snake-light.svg?color_snake=#c2347f&color_dots=#f1e8f6,#f6c1da,#ee8fbf,#c064b0,#7a3a8f
+
+      - uses: abozanona/pacman-contribution-graph@d258e3fb01511c1ff4fe6418408ede37b2ad4935 # v5.0.0
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          games: "pacman,breakout,galaga,puzzle-bobble,bomberman"
+
+      - name: Publicar en la rama output
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          git init -q -b output
+          git add *.svg
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" commit -qm "Actualizar animaciones"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output

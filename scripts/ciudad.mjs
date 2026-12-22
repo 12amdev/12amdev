@@ -26,7 +26,7 @@ let city = "", lights = "", labels = "", lastMonth = -1, lastX = -99;
 weeks.forEach((week, i) => {
   const x = X0 + i * STEP, total = week.contributionDays.reduce((n, d) => n + d.contributionCount, 0);
   const crown = between(2, 78) + Math.min(56, total * 3), top = GROUND - 7 * 12 - 12 - crown;
-  const body = ["#0e1013", "#13151a", "#181b20", "#101216"][between(0, 3)], w = STEP - (rnd() < 0.3 ? 1 : 0);
+  const body = ["#0e1013", "#13151a", "#181b20", "#101216"][between(0, 3)], w = STEP;
   if (crown > 40) { // remate escalonado
     const step = between(10, 20);
     city += `<path d="M${x} ${GROUND}V${top + step}h3V${top}h${w - 6}v${step}h3V${GROUND}z" fill="${body}"/>`;
