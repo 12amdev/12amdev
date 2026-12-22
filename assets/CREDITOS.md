@@ -1,6 +1,6 @@
 # Créditos
 
-Las escenas son originales, pintadas por código con un motor propio.
+Los dibujos son originales, hechos por código con un motor propio.
 
 Letra de los rótulos: Jersey 10, 15 y 25, de Sarah Cadigan-Fried (SIL Open Font License).
 

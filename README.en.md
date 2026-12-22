@@ -6,7 +6,7 @@ I'm Santiago, a student at **Universidad Católica de Cuenca** and a full-stack 
 
 ## Projects
 
-<a href="https://github.com/SantiagoMarquez06/neuroacceso"><img src="assets/neuroacceso.svg" width="100%" alt="Building at night whose lit windows draw an EEG signal"></a>
+<a href="https://github.com/SantiagoMarquez06/neuroacceso"><img src="assets/neuroacceso.svg" width="100%" alt="Street at night whose lit windows draw an EEG signal"></a>
 
 **NeuroAcceso.** Hands-free PC control with an EEG headset: head movement, facial gestures and a keyboard that talks. Academic prototype by a team of two; I built the engine.
 
@@ -15,7 +15,7 @@ I'm Santiago, a student at **Universidad Católica de Cuenca** and a full-stack 
 
 <br>
 
-<a href="https://github.com/SantiagoMarquez06/Tests-meshcompute"><img src="assets/meshcompute.svg" width="100%" alt="Three buildings linked by cables; a packet of light hops between them"></a>
+<a href="https://github.com/SantiagoMarquez06/Tests-meshcompute"><img src="assets/meshcompute.svg" width="100%" alt="Three houses with a computer drawn in their windows; packets of light travel along the cable between them and light them up on arrival"></a>
 
 **MeshCompute.** P2P marketplace for AI inference, designed so the central server never sees your prompt. Prototype by a team of three, with simulated or testnet payments.
 
@@ -24,7 +24,7 @@ I'm Santiago, a student at **Universidad Católica de Cuenca** and a full-stack 
 
 <br>
 
-<img src="assets/facturacion-en.svg" width="100%" alt="Building whose windows write out an invoice and end with a check mark">
+<img src="assets/facturacion-en.svg" width="100%" alt="Street whose windows write out an invoice and end with a check mark">
 
 **SRI Invoicing.** Electronic invoicing for Ecuador: builds the XML, signs it with XAdES-BES and sends it to the tax authority. Team project.
 
@@ -33,7 +33,7 @@ Private code
 
 <br>
 
-<img src="assets/ntag213.svg" width="100%" alt="Building whose windows draw a phone reading an NFC tag">
+<img src="assets/ntag213.svg" width="100%" alt="Street whose windows draw a phone reading an NFC tag">
 
 **NTAG213 Studio.** Mobile app to read, write and configure NFC tags, with 22 record types. In development by a team of two.
 
@@ -42,7 +42,7 @@ Private code
 
 <br>
 
-<img src="assets/murdered-souls.svg" width="100%" alt="Dark building searched by two flashlights until a red skull appears">
+<img src="assets/murdered-souls.svg" width="100%" alt="Dark street searched by two flashlights until a red skull appears">
 
 **Murdered Souls.** Two-player detective game: clues are split, the board is shared, and there are three original cases. Built on my own.
 
@@ -53,7 +53,7 @@ Private code
 
 ## What I work with
 
-<img src="assets/stack-en.svg" width="100%" alt="Four buildings with signs: Java, TypeScript, Python, Dart, Spring Boot, FastAPI, React, Next.js, Angular, Flutter, PostgreSQL, Supabase, Docker">
+<picture><source media="(max-width: 600px)" srcset="assets/stack-en-movil.svg"><img src="assets/stack-en.svg" width="100%" alt="Four buildings with signs: Java, TypeScript, Python, Dart, Spring Boot, FastAPI, React, Next.js, Angular, Flutter, PostgreSQL, Supabase, Docker"></picture>
 
 ## My year on GitHub
 
