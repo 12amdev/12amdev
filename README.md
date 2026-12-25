@@ -6,21 +6,21 @@ Soy Santiago, estudiante de la **Universidad Católica de Cuenca** y desarrollad
 
 ## Proyectos
 
-<a href="https://github.com/SantiagoMarquez06/neuroacceso"><img src="assets/neuroacceso.svg" width="100%" alt="Calle de noche cuyas ventanas encendidas dibujan una señal EEG"></a>
+<a href="https://github.com/12amdev/neuroacceso"><img src="assets/neuroacceso.svg" width="100%" alt="Calle de noche cuyas ventanas encendidas dibujan una señal EEG"></a>
 
 **NeuroAcceso.** Controla el PC sin manos con un casco EEG: mueves la cabeza, haces gestos y el teclado habla por ti. Prototipo académico en equipo de dos; yo hice el motor.
 
 <sub>Python, FastAPI, React, TypeScript</sub><br>
-[Ver el código](https://github.com/SantiagoMarquez06/neuroacceso)
+[Ver el código](https://github.com/12amdev/neuroacceso)
 
 <br>
 
-<a href="https://github.com/SantiagoMarquez06/Tests-meshcompute"><img src="assets/meshcompute.svg" width="100%" alt="Tres casas con un ordenador dibujado en sus ventanas; paquetes de luz viajan por el cable que las une y las encienden al llegar"></a>
+<a href="https://github.com/12amdev/Tests-meshcompute"><img src="assets/meshcompute.svg" width="100%" alt="Tres casas con un ordenador dibujado en sus ventanas; paquetes de luz viajan por el cable que las une y las encienden al llegar"></a>
 
 **MeshCompute.** Marketplace P2P de inferencia de IA, diseñado para que el servidor central nunca vea tu prompt. Prototipo en equipo de tres, con pagos simulados o en testnet.
 
 <sub>TypeScript, Node.js, Fastify</sub><br>
-[Ver el código](https://github.com/SantiagoMarquez06/Tests-meshcompute)
+[Ver el código](https://github.com/12amdev/Tests-meshcompute)
 
 <br>
 
@@ -59,7 +59,7 @@ Código privado
 
 Cada edificio es un mes. Las ventanas encendidas son los días en que subí algo.
 
-<img src="https://raw.githubusercontent.com/SantiagoMarquez06/SantiagoMarquez06/output/ciudad-es.svg" width="100%" alt="Mis contribuciones del último año dibujadas como una calle de noche">
+<img src="https://raw.githubusercontent.com/12amdev/12amdev/output/ciudad-es.svg" width="100%" alt="Mis contribuciones del último año dibujadas como una calle de noche">
 
 [Ver mis contribuciones en otros juegos](animaciones.md)
 

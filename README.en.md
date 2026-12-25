@@ -6,21 +6,21 @@ I'm Santiago, a student at **Universidad Católica de Cuenca** and a full-stack 
 
 ## Projects
 
-<a href="https://github.com/SantiagoMarquez06/neuroacceso"><img src="assets/neuroacceso.svg" width="100%" alt="Street at night whose lit windows draw an EEG signal"></a>
+<a href="https://github.com/12amdev/neuroacceso"><img src="assets/neuroacceso.svg" width="100%" alt="Street at night whose lit windows draw an EEG signal"></a>
 
 **NeuroAcceso.** Hands-free PC control with an EEG headset: head movement, facial gestures and a keyboard that talks. Academic prototype by a team of two; I built the engine.
 
 <sub>Python, FastAPI, React, TypeScript</sub><br>
-[See the code](https://github.com/SantiagoMarquez06/neuroacceso)
+[See the code](https://github.com/12amdev/neuroacceso)
 
 <br>
 
-<a href="https://github.com/SantiagoMarquez06/Tests-meshcompute"><img src="assets/meshcompute.svg" width="100%" alt="Three houses with a computer drawn in their windows; packets of light travel along the cable between them and light them up on arrival"></a>
+<a href="https://github.com/12amdev/Tests-meshcompute"><img src="assets/meshcompute.svg" width="100%" alt="Three houses with a computer drawn in their windows; packets of light travel along the cable between them and light them up on arrival"></a>
 
 **MeshCompute.** P2P marketplace for AI inference, designed so the central server never sees your prompt. Prototype by a team of three, with simulated or testnet payments.
 
 <sub>TypeScript, Node.js, Fastify</sub><br>
-[See the code](https://github.com/SantiagoMarquez06/Tests-meshcompute)
+[See the code](https://github.com/12amdev/Tests-meshcompute)
 
 <br>
 
@@ -59,7 +59,7 @@ Private code
 
 Each building is a month. Lit windows are the days I shipped something.
 
-<img src="https://raw.githubusercontent.com/SantiagoMarquez06/SantiagoMarquez06/output/ciudad-en.svg" width="100%" alt="My contributions over the last year drawn as a street at night">
+<img src="https://raw.githubusercontent.com/12amdev/12amdev/output/ciudad-en.svg" width="100%" alt="My contributions over the last year drawn as a street at night">
 
 [See my contributions as other games](animaciones.md)
 
